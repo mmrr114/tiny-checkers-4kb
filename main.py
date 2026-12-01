@@ -1,6 +1,7 @@
 import json,os,urllib.request as u
 E=os.environ.get("MAKEFUN_ENV_URL") or exit()
-S=[-1]*128;J=[-1]*128;A="00247110";V=[[0]*32 for _ in range(4)]
+S=[-1]*128
+J=[-1]*128;A="00247110";V=[[0]*32 for _ in range(4)]
 for q in range(32):
  r=q>>2;f=(q&3)*2+r%2
  for d in range(4):
