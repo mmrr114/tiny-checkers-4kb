@@ -1,3 +1,4 @@
+# rev5
 # rev4
 import json,os,urllib.request as u
 E=os.environ.get("MAKEFUN_ENV_URL") or exit()
@@ -11,8 +12,8 @@ for q in range(32):
   if 0<=x<8 and 0<=y<8:S[q*4+d]=x*4+y//2
   x+=a;y+=b
   if 0<=x<8 and 0<=y<8:J[q*4+d]=x*4+y//2
- m=int(A[r])+3*(2<=r<=5)*(2<=f<=5)-(f%7==0)
- if r==0:m+=8 if f in(2,6) else 4 if f==4 else 0
+ m=int(A[r])+3*(2<=r<=5)*(2<=f<=5)-(f%7<1)
+ if r==0:m+=8 if f in(2,6) else 4*(f==4)
  t=3*(min(f,7-f)+min(r,7-r))-6
  V[0][q]=100+m;V[1][q]=130+t;V[2][31-q]=-100-m;V[3][31-q]=-130-t
 MA=100000;MP=128
