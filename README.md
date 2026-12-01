@@ -6,7 +6,7 @@
 
 A complete checkers engine in **4,089 bytes of Python** — the whole engine is `main.py`, standard library only, and it reads no other file. It plays English draughts on the standard 32 dark squares with forced captures and multi-jumps: a 32-bit bitboard core, alpha-beta search with iterative deepening, principal-variation search and late-move reductions, a transposition table, killer moves, and a quiescence search that extends captures until the position is quiet. The evaluation combines material, piece-square tables and an endgame term that rewards trading down when ahead.
 
-The search runs to a **fixed node budget** — 11,000 nodes in the midgame (12–19 pieces), 8,000 in the opening and the endgame — never to a clock, so every trial replays move for move exactly. Deterministic: no randomness, no wall-clock reads. Locally verified on the competition kit's own grading harness (Elo 1143 over a 24-game trial, with the thinking clock finishing comfortably inside its budget).
+The search runs to a **fixed node budget** — 11,500 nodes in the midgame (12–19 pieces), 8,000 in the opening and the endgame — never to a clock, so every trial replays move for move exactly. Deterministic: no randomness, no wall-clock reads. Locally verified on the competition kit's own grading harness (Elo 1141 over a 24-game trial, with the thinking clock finishing comfortably inside its budget).
 
 ## Run it
 
