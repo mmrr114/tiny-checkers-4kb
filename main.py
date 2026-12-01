@@ -1,3 +1,4 @@
+# rev4
 import json,os,urllib.request as u
 E=os.environ.get("MAKEFUN_ENV_URL") or exit()
 S=[-1]*128
@@ -108,8 +109,7 @@ while g.get("status")!="done":
    n=(b|w).bit_count();Y_=Y(b,w,k,s,int(p[2]));v=G(Y_.b,Y_.w,Y_.k,Y_.d)
    if len(v)==1:mv=v[0]
    else:
-    Y_.B=v[0];Y_.C=0
-    N=8000 if n>=20 else 11500 if n>=12 else 8000
+    Y_.B=v[0];Y_.C=0;N=8000 if n>=20 else 11500 if n>=12 else 8000
     for D in range(1,33):
      Y_.l=0 if D==1 else N;Y_.a=0;Y_.nx(D,-MA-1,MA+1,0)
      if Y_.a or Y_.C>=MA-MP:break
